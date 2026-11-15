@@ -306,13 +306,9 @@ strong { font-weight: 500; color: var(--terra); }
   .service__img img { aspect-ratio: 2 / 3; }
 }
 
-/* ---------- Passaggi numerati (solo dove c'è una sequenza) ---------- */
+/* ---------- Passaggi (senza numeri, su richiesta di Cristina) ---------- */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.25rem; counter-reset: step; }
 .step { position: relative; padding-top: 1.4rem; border-top: 1px solid var(--travertino); counter-increment: step; }
-.step::before {
-  content: counter(step); display: block; font-family: var(--serif); font-weight: 500; font-size: 2.8rem; line-height: 1;
-  color: var(--rovere); margin-bottom: .9rem;
-}
 .step h3 { font-size: 1.45rem; margin-bottom: .45rem; }
 .step p { font-size: 1rem; margin: 0; }
 @media (min-width: 44em) { .steps { grid-template-columns: repeat(2, 1fr); gap: 2.5rem 2rem; } }
